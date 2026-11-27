@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Collection | Majestic Essencera</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="Assets/brand logo.png">
+</head>
+<body>
+    <!-- Navigation Bar (Matches index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-royal fixed-top">
+        <div class="container-fluid">
+            <!-- Brand with Logo - Left side -->
+            <a class="navbar-brand brand-left" href="index.html">
+                <img src="Assets/brand logo.png" alt="Majestic Essencera Logo" class="brand-logo me-2">
+                <span class="brand-text">MAJESTIC ESSENCERA</span>
+            </a>
+            
+            <!-- Hamburger Toggle for Mobile -->
+            <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapseKids" aria-controls="navbarCollapseKids" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars" style="color: #D4B356;"></i>
+            </button>
+            
+            <!-- Desktop Menu (hidden on mobile) -->
+            <div class="collapse navbar-collapse" id="navbarCollapseKids">
+                <div class="navbar-nav ms-auto align-items-center desktop-nav-right">
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="collections.html">Collection</a>
+                    <a class="nav-link" href="arabic-scent.html">Arabic</a>
+                    <a class="nav-link" href="new-trend.html">New Trend</a>
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                    
+                    <!-- Desktop Cart Icon (hidden on mobile) -->
+                    <div class="nav-icon cart-icon ms-4" id="cartIconDesktopKids">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Kids Carousel Section (Below Navbar) -->
+    <div id="kidsCarousel" class="carousel slide carousel-fade kids-carousel" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Assets/kids carousel 1.jpg" class="d-block w-100" alt="Kids Collection 1" height="600px">
+                <div class="carousel-caption kids-carousel-caption">
+                    <h3>Gentle & Playful Fragrances</h3>
+                    <p>Specially formulated for children's delicate skin</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Assets/kids carousel 2.jpeg" class="d-block w-100" alt="Kids Collection 2" height="600px">
+                <div class="carousel-caption kids-carousel-caption">
+                    <h3>Alcohol-Free & Hypoallergenic</h3>
+                    <p>Safe for daily use and sensitive skin</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="Assets/kids carousel 3.jpeg" class="d-block w-100" alt="Kids Collection 3" height="600px">
+                <div class="carousel-caption kids-carousel-caption">
+                    <h3>Fun & Magical Scents</h3>
+                    <p>Inspired by childhood dreams and adventures</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#kidsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#kidsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content kids-main-content">
+        <div class="container">
+            <!-- Page Header (Below Carousel) -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <h1 class="page-title">Kids Collection</h1>
+                    <p class="lead">Gentle, playful fragrances for the little ones</p>
+                </div>
+            </div>
+
+            <!-- Product Cards -->
+            <div class="row">
+                <!-- Product 1 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="card royal-card">
+                        <img src="Assets/k-card-1.png" class="card-img-top" alt="Bubble Gum Fantasy">
+                        <div class="card-body card-body-royal">
+                            <h3 class="card-title-royal">Bubble Gum Fantasy</h3>
+                            <p class="card-text-royal">A sweet, playful fragrance that captures the joy of childhood. With notes of bubble gum, cotton candy, and vanilla, this alcohol-free perfume is perfect for little girls who love all things sweet and sparkly.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <div>
+                                    <h4 class="price-tag">$65.00</h4>
+                                    <small class="text-muted">50ml Alcohol-Free Perfume</small>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Add to Cart Button at Bottom -->
+                        <div class="card-footer-royal">
+                            <button class="btn btn-royal w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="card royal-card">
+                        <img src="Assets/k-card-2.png" class="card-img-top" alt="Superhero Sparkle">
+                        <div class="card-body card-body-royal">
+                            <h3 class="card-title-royal">Superhero Sparkle</h3>
+                            <p class="card-text-royal">An energetic, fun fragrance for little heroes! With citrus notes, apple, and a hint of mint, this fresh scent is perfect for active boys and girls. The bottle features a superhero-themed design.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <div>
+                                    <h4 class="price-tag">$65.00</h4>
+                                    <small class="text-muted">50ml Alcohol-Free Perfume</small>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Add to Cart Button at Bottom -->
+                        <div class="card-footer-royal">
+                            <button class="btn btn-royal w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <div class="card royal-card">
+                        <img src="Assets/k-card-3.png" class="card-img-top" alt="Fairy Garden">
+                        <div class="card-body card-body-royal">
+                            <h3 class="card-title-royal">Fairy Garden</h3>
+                            <p class="card-text-royal">A magical floral fragrance with notes of rose, lily of the valley, and pear. Delicate and enchanting, this perfume is perfect for little princesses who believe in magic. The bottle features a fairy-themed design.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <div>
+                                    <h4 class="price-tag">$70.00</h4>
+                                    <small class="text-muted">50ml Alcohol-Free Perfume</small>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Add to Cart Button at Bottom -->
+                        <div class="card-footer-royal">
+                            <button class="btn btn-royal w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Safety Information -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="contact-info kids-contact-info">
+                        <h3 class="text-center mb-4" style="color: #7D0A0A;">Safety First: Our Commitment to Children</h3>
+                        <div class="row">
+                            <div class="col-md-8 mx-auto">
+                                <p class="lead text-center mb-4">All Majestic Essencera kids' products are specially formulated with children's delicate skin in mind. Safety and quality are our top priorities.</p>
+                                
+                                <div class="row mt-4">
+                                    <div class="col-md-4 mb-4 text-center">
+                                        <div class="mb-3">
+                                            <i class="fas fa-check-circle" style="font-size: 2.5rem; color: #D4B356;"></i>
+                                        </div>
+                                        <h5>Alcohol-Free</h5>
+                                        <p class="small">Our kids' perfumes contain no alcohol, making them gentle on sensitive skin and safe for daily use.</p>
+                                    </div>
+                                    <div class="col-md-4 mb-4 text-center">
+                                        <div class="mb-3">
+                                            <i class="fas fa-flask" style="font-size: 2.5rem; color: #D4B356;"></i>
+                                        </div>
+                                        <h5>Hypoallergenic</h5>
+                                        <p class="small">All formulas are dermatologically tested and free from common allergens, ensuring they're suitable for sensitive skin.</p>
+                                    </div>
+                                    <div class="col-md-4 mb-4 text-center">
+                                        <div class="mb-3">
+                                            <i class="fas fa-leaf" style="font-size: 2.5rem; color: #D4B356;"></i>
+                                        </div>
+                                        <h5>Natural Ingredients</h5>
+                                        <p class="small">We use high-quality natural ingredients and avoid harsh chemicals, synthetic dyes, and parabens.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-4">
+                                    <h5><i class="fas fa-info-circle"></i> Important Safety Note</h5>
+                                    <p>While our kids' fragrances are specially formulated for children, we recommend performing a patch test before first use. Apply a small amount to the inside of the elbow and wait 24 hours to check for any reaction. Discontinue use if irritation occurs and consult a pediatrician if needed.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Age Guidelines -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="contact-info kids-contact-info">
+                        <h3 class="text-center mb-4" style="color: #7D0A0A;">Age-Appropriate Fragrance Guide</h3>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <div class="text-center p-3" style="border: 2px solid #D4B356; border-radius: 10px; height: 100%;">
+                                    <h5 style="color: #7D0A0A;">Ages 3-6</h5>
+                                    <p class="small">Light, simple scents with single-note profiles. Recommended: Cotton Candy Clouds, Bubble Gum Fantasy</p>
+                                    <div class="mt-3">
+                                        <i class="fas fa-child" style="font-size: 2rem; color: #D4B356;"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="text-center p-3" style="border: 2px solid #D4B356; border-radius: 10px; height: 100%;">
+                                    <h5 style="color: #7D0A0A;">Ages 7-10</h5>
+                                    <p class="small">Slightly more complex scents with 2-3 notes. Recommended: Fairy Garden, Superhero Sparkle</p>
+                                    <div class="mt-3">
+                                        <i class="fas fa-user" style="font-size: 2rem; color: #D4B356;"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="text-center p-3" style="border: 2px solid #D4B356; border-radius: 10px; height: 100%;">
+                                    <h5 style="color: #7D0A0A;">Ages 11-12</h5>
+                                    <p class="small">Bridge to adult fragrances with more sophisticated blends. Recommended: Citrus Splash, Floral Fantasy</p>
+                                    <div class="mt-3">
+                                        <i class="fas fa-user-friends" style="font-size: 2rem; color: #D4B356;"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-center mt-4"><small><em>Note: We recommend introducing children to fragrance around age 3-4, starting with very light application and always under adult supervision.</em></small></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-royal">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-column">
+                    <h4 class="footer-title">Customer Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="return-policy.html" class="footer-link">Return Policy</a></li>
+                        <li><a href="shipping.html" class="footer-link">Shipping Information</a></li>
+                        <li><a href="faq.html" class="footer-link">FAQ</a></li>
+                        <li><a href="privacy-policy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="footer-link">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4 footer-column">
+                    <div class="divider d-md-none"></div>
+                    <h4 class="footer-title">Stay Connected</h4>
+                    <p>Sign up for our newsletter and get 10% off your first order!</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-royal w-100">Sign Up</button>
+                    </form>
+                </div>
+                
+                <div class="col-md-4 footer-column">
+                    <div class="divider d-md-none"></div>
+                    <h4 class="footer-title">Country & Payment</h4>
+                    <select class="country-select">
+                        <option value="us">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="uae">United Arab Emirates</option>
+                        <option value="fr">France</option>
+                        <option value="pk">Pakistan</option>
+                        <option value="sa">Saudi Arabia</option>
+                    </select>
+                    <h5 class="mt-3">We Accept</h5>
+                    <div class="payment-methods">
+                       <img src="https://cdn.simpleicons.org/visa" alt="Visa" class="payment-icon">
+                        <img src="https://cdn.simpleicons.org/mastercard" alt="MasterCard" class="payment-icon">
+                        <img src="https://cdn.simpleicons.org/paypal" alt="PayPal" class="payment-icon">
+                        <img src="https://cdn.simpleicons.org/googlepay" alt="Google Pay" class="payment-icon">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Majestic Essencera. All rights reserved. | Crafted with passion for perfume lovers worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Add to cart functionality
+        document.querySelectorAll('.btn-royal').forEach(button => {
+            if (button.textContent === 'Add to Cart') {
+                button.addEventListener('click', function() {
+                    const card = this.closest('.card');
+                    const productName = card.querySelector('.card-title-royal').textContent;
+                    const productPrice = card.querySelector('.price-tag').textContent;
+                    alert(`Added ${productName} (${productPrice}) to your cart!`);
+                });
+            }
+        });
+        
+        // Initialize carousel with autoplay
+        const kidsCarousel = document.querySelector('#kidsCarousel');
+        if (kidsCarousel) {
+            const carousel = new bootstrap.Carousel(kidsCarousel, {
+                interval: 3000, // 3 seconds
+                wrap: true
+            });
+        }
+    </script>
+</body>
+</html>

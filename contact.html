@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Majestic Essencera</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="Assets/brand logo.png">
+</head>
+<body>
+    <!-- Navigation Bar (Same as index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-royal fixed-top">
+        <div class="container-fluid">
+            <!-- Brand with Logo - Left side -->
+            <a class="navbar-brand brand-left" href="index.html">
+                <img src="Assets/brand logo.png" alt="Majestic Essencera Logo" class="brand-logo me-2">
+                <span class="brand-text">MAJESTIC ESSENCERA</span>
+            </a>
+            
+            <!-- Hamburger Toggle for Mobile -->
+            <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars" style="color: #D4B356;"></i>
+            </button>
+            
+            <!-- Desktop Menu (hidden on mobile) -->
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto align-items-center desktop-nav-right">
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="collections.html">Collection</a>
+                    <a class="nav-link" href="arabic-scent.html">Arabic</a>
+                    <a class="nav-link" href="new-trend.html">New Trend</a>
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                    
+                    <!-- Desktop Cart Icon (hidden on mobile) -->
+                    <div class="nav-icon cart-icon ms-4" id="cartIconDesktop">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="lead">We're here to assist you with all your fragrance needs</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content-contact">
+        <div class="container">
+            <div class="row">
+                <!-- Left Column - Contact Information -->
+                <div class="col-lg-6 mb-5">
+                    <div class="contact-info">
+                        <h4>Get in Touch</h4>
+                        <p class="mb-4">Our customer service team is available to assist you with any questions, concerns, or special requests you may have about our products and services.</p>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <h5>UAN Number</h5>
+                            <p>+1-800-MAJESTIC (1-800-625-3784)</p>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-headset"></i>
+                            <h5>Customer Service</h5>
+                            <p>+1-888-555-ESSENCE (1-888-555-3773)</p>
+                            <p>Available Monday to Friday, 9 AM to 6 PM EST</p>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h5>Head Office Address</h5>
+                            <p>Majestic Essencera Headquarters<br>
+                            123 Royal Avenue<br>
+                            Paris, France 75008</p>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <h5>Email Addresses</h5>
+                            <p>General Inquiries: info@majesticessencera.com</p>
+                            <p>Customer Support: support@majesticessencera.com</p>
+                            <p>Wholesale Orders: wholesale@majesticessencera.com</p>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-store"></i>
+                            <h5>Global Boutiques</h5>
+                            <p>Paris | Dubai | New York | London | Tokyo | Sydney</p>
+                            <p>Visit our boutiques for personalized fragrance consultations</p>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <h5>Emergency Contact</h5>
+                            <p>For product safety concerns or urgent matters:<br>
+                            <strong>+33-1-40-20-50-60</strong> (Available 24/7)</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Contact Form -->
+                <div class="col-lg-6 mb-5">
+                    <div class="contact-form">
+                        <h4 class="mb-4">Send Us a Message</h4>
+                        <p class="mb-4">Fill out the form below and we'll get back to you within 24-48 hours.</p>
+                        
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control form-control-royal" placeholder="Full Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control form-control-royal" placeholder="Email Address" required>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control form-control-royal" placeholder="Contact Number" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <select class="form-control form-control-royal" required>
+                                        <option value="" disabled selected>Select Country</option>
+                                        <option value="us">United States</option>
+                                        <option value="uk">United Kingdom</option>
+                                        <option value="uae">United Arab Emirates</option>
+                                        <option value="fr">France</option>
+                                        <option value="pk">Pakistan</option>
+                                        <option value="sa">Saudi Arabia</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <select class="form-control form-control-royal" required>
+                                <option value="" disabled selected>Select Inquiry Type</option>
+                                <option value="return-policy">Return Policy</option>
+                                <option value="shipping-info">Shipping Information</option>
+                                <option value="faq">FAQ</option>
+                                <option value="privacy-policy">Privacy Policy</option>
+                                <option value="term-cond">Terms & Conditions</option>
+                                <option value="other">Other</option>
+                            </select>
+                            
+                            <textarea class="form-control form-control-royal" rows="5" placeholder="Your Message" required></textarea>
+                            
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="newsletterCheck">
+                                <label class="form-check-label" for="newsletterCheck">
+                                    Subscribe to our newsletter for exclusive offers and updates
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-royal w-100">Send Message</button>
+                        </form>
+                        
+                        <div class="mt-4 text-center">
+                            <p>Alternatively, you can reach us through:</p>
+                            <div class="social-icons justify-content-center">
+                                <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-facebook-messenger"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-icon"><i class="fas fa-comment-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map Section -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="contact-info">
+                        <h4 class="text-center mb-4">Find Our Boutiques Worldwide</h4>
+                        <div class="video-container">
+                            <!-- Placeholder for map - in real implementation, you would embed Google Maps -->
+                            <div style="width: 100%; height: 100%; background-color: #f8f5ef; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                                <div class="text-center p-5">
+                                    <i class="fas fa-map-marked-alt" style="font-size: 4rem; color: #D4B356; margin-bottom: 20px;"></i>
+                                    <h5 style="color: #7D0A0A;">Interactive Store Locator</h5>
+                                    <p>Find the nearest Majestic Essencera boutique to experience our fragrances in person</p>
+                                    <button class="btn btn-royal mt-3">View Store Locations</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-royal">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-column">
+                    <h4 class="footer-title">Customer Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="return-policy.html" class="footer-link">Return Policy</a></li>
+                        <li><a href="shipping.html" class="footer-link">Shipping Information</a></li>
+                        <li><a href="faq.html" class="footer-link">FAQ</a></li>
+                        <li><a href="privacy-policy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="footer-link">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4 footer-column">
+                    <div class="divider d-md-none"></div>
+                    <h4 class="footer-title">Stay Connected</h4>
+                    <p>Sign up for our newsletter and get 10% off your first order!</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-royal w-100">Sign Up</button>
+                    </form>
+                </div>
+                
+                <div class="col-md-4 footer-column">
+                    <div class="divider d-md-none"></div>
+                    <h4 class="footer-title">Country & Payment</h4>
+                    <select class="country-select">
+                        <option value="us">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="uae">United Arab Emirates</option>
+                        <option value="fr">France</option>
+                        <option value="pk">Pakistan</option>
+                        <option value="sa">Saudi Arabia</option>
+                    </select>
+                    <h5 class="mt-3">We Accept</h5>
+                    <div class="payment-methods">
+                       <img src="https://cdn.simpleicons.org/visa" alt="Visa" class="payment-icon">
+                        <img src="https://cdn.simpleicons.org/mastercard" alt="MasterCard" class="payment-icon">
+                        <img src="https://cdn.simpleicons.org/paypal" alt="PayPal" class="payment-icon">
+                        <img src="https://cdn.simpleicons.org/googlepay" alt="Google Pay" class="payment-icon">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Majestic Essencera. All rights reserved. | Crafted with passion for perfume lovers worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Form submission handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you within 24-48 hours.');
+            this.reset();
+        });
+
+        // Glow effect for icons
+        document.querySelectorAll('.nav-icon, .social-icon').forEach(icon => {
+            icon.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.1)';
+                this.style.textShadow = '0 0 10px rgba(212, 179, 86, 0.7)';
+            });
+            
+            icon.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+                this.style.textShadow = 'none';
+            });
+        });
+
+        // Footer link hover effect
+        document.querySelectorAll('.footer-link').forEach(link => {
+            link.addEventListener('mouseenter', function() {
+                this.style.textDecoration = 'underline';
+                this.style.textShadow = '0 0 5px rgba(212, 179, 86, 0.7)';
+            });
+            
+            link.addEventListener('mouseleave', function() {
+                this.style.textDecoration = 'none';
+                this.style.textShadow = 'none';
+            });
+        });
+
+        // Store location button
+        document.querySelector('.btn-royal.mt-3').addEventListener('click', function() {
+            alert('Store locator feature coming soon!');
+        });
+    </script>
+</body>
+</html>
